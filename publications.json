@@ -1,6 +1,54 @@
 [
   {
     "year": "2026",
+    "title": "oMEGACat-JWST I.: Project description and photometric data release",
+    "authors": [
+      "H\u00e4berle, Maximilian",
+      "Clontz, Callie",
+      "Griggio, Massimo",
+      "Libralato, Mattia",
+      "Carlton, Isabella",
+      "Souza, Stefano",
+      "Neumayer, Nadine",
+      "Seth, Anil",
+      "Smith, Peter J.",
+      "Anderson, Jay",
+      "Alfaro-Cuello, Mayte",
+      "Baumgardt, Holger"
+    ],
+    "journal": "arXiv:2611.23150",
+    "doctype": "eprint",
+    "me": 8,
+    "bibcode": "2026arXiv261123150H",
+    "adsUrl": "https://scixplorer.org/abs/2026arXiv261123150H/abstract",
+    "arxivUrl": "https://arxiv.org/abs/2611.23150"
+  },
+  {
+    "year": "2026",
+    "title": "oMEGACat. XI. Kinematic Characterization of Omega Centauri's Subpopulations: A Flattened Primordial Component",
+    "authors": [
+      "Smith, Peter J.",
+      "Neumayer, N.",
+      "Seth, A. C.",
+      "Clontz, C.",
+      "H\u00e4berle, M.",
+      "Souza, S. O.",
+      "Wang, Z.",
+      "van de Ven, G.",
+      "Nitschai, M. S.",
+      "Libralato, M.",
+      "Feldmeier-Krause, A.",
+      "Kamann, S."
+    ],
+    "journal": "arXiv:2611.15866",
+    "doctype": "eprint",
+    "me": 0,
+    "bibcode": "2026arXiv261115866S",
+    "adsUrl": "https://scixplorer.org/abs/2026arXiv261115866S/abstract",
+    "arxivUrl": "https://arxiv.org/abs/2611.15866"
+  },
+  {
+    "year": "2026",
     "title": "BOSS-CLAM: Utilizing a Constrained Linear Absorption Model to Infer Stellar Parameters from BOSS Spectra",
     "authors": [
       "Medan, Ilija",
@@ -22,6 +70,30 @@
     "bibcode": "2026ApJS..287....5M",
     "adsUrl": "https://scixplorer.org/abs/2026ApJS..287....5M/abstract",
     "arxivUrl": "https://arxiv.org/abs/2607.22822"
+  },
+  {
+    "year": "2026",
+    "title": "oMEGACat. IX. Chemical Tagging of Omega Centauri Populations with Machine Learning-inferred Abundances from the MUSE Spectrograph",
+    "authors": [
+      "Wang, Z.",
+      "Seth, A. C.",
+      "Clontz, C.",
+      "Neumayer, N.",
+      "H\u00e4berle, M.",
+      "Kamann, S.",
+      "Latour, M.",
+      "Nitschai, M. S.",
+      "Smith, P. J.",
+      "Souza, S. O.",
+      "van de Ven, G.",
+      "Alfaro-Cuello, M."
+    ],
+    "journal": "ApJ, 1012, 77",
+    "doctype": "article",
+    "me": 8,
+    "bibcode": "2026ApJ..1012...77W",
+    "adsUrl": "https://scixplorer.org/abs/2026ApJ..1012...77W/abstract",
+    "arxivUrl": null
   },
   {
     "year": "2026",
