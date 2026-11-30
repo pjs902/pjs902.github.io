@@ -93,7 +93,7 @@
     "me": 8,
     "bibcode": "2026ApJ..1012...77W",
     "adsUrl": "https://scixplorer.org/abs/2026ApJ..1012...77W/abstract",
-    "arxivUrl": null
+    "arxivUrl": "https://arxiv.org/abs/2603.01041"
   },
   {
     "year": "2026",
@@ -259,30 +259,6 @@
     "bibcode": "2026arXiv260614852T",
     "adsUrl": "https://scixplorer.org/abs/2026arXiv260614852T/abstract",
     "arxivUrl": "https://arxiv.org/abs/2606.14852"
-  },
-  {
-    "year": "2026",
-    "title": "oMEGACat. IX. Chemical Tagging of Omega Centauri Populations with Machine-Learning-Inferred Abundances from the MUSE Spectrograph",
-    "authors": [
-      "Wang, Z.",
-      "Seth, A. C.",
-      "Clontz, C.",
-      "Neumayer, N.",
-      "H\u00e4berle, M.",
-      "Kamann, S.",
-      "Latour, M.",
-      "Nitschai, M. S.",
-      "Smith, P. J.",
-      "Souza, S. O.",
-      "van de Ven, G.",
-      "Alfaro-Cuello, M."
-    ],
-    "journal": "arXiv:2603.01041",
-    "doctype": "eprint",
-    "me": 8,
-    "bibcode": "2026arXiv260301041W",
-    "adsUrl": "https://scixplorer.org/abs/2026arXiv260301041W/abstract",
-    "arxivUrl": "https://arxiv.org/abs/2603.01041"
   },
   {
     "year": "2026",
